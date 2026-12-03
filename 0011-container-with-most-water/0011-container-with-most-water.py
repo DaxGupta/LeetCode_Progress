@@ -9,10 +9,7 @@ class Solution:
         maxprod=0
 
         while left<right:
-            wide=right-left
-            h=min(height[left],height[right])
-
-            prod=wide*h
+            prod=(right-left)*(min(height[left],height[right]))
             maxprod = max(maxprod,prod)
 
             if height[left]>height[right]:
