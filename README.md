@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/DaxGupta/LeetCode_Progress/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/DaxGupta/LeetCode_Progress/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/DaxGupta/LeetCode_Progress/tree/master/0853-car-fleet) |
+| [0875-koko-eating-bananas](https://github.com/DaxGupta/LeetCode_Progress/tree/master/0875-koko-eating-bananas) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/DaxGupta/LeetCode_Progress/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/DaxGupta/LeetCode_Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/DaxGupta/LeetCode_Progress/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/DaxGupta/LeetCode_Progress/tree/master/0875-koko-eating-bananas) |
 ## Greedy
 |  |
 | ------- |
